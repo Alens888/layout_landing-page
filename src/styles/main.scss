@@ -1,3 +1,54 @@
+/* #region page */
 body {
   margin: 0;
 }
+/* #endregion */
+/* #region header */
+.header {
+  box-sizing: border-box;
+  padding: 24px 20px 40px;
+  height: 100vh;
+  background-image: url(/src/images/header-bg-mobile.png);
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header__top {
+  display: flex;
+  justify-content: space-between;
+}
+.header.icons {
+  display: flex;
+  gap: 24px;
+}
+
+.header__title {
+display: flex
+}
+/* #endregion */
+
+/* #region icon */
+.icon {
+  display: block;
+  height: 24px;
+  width: 24px;
+}
+
+.icon--phone {
+  background-image: url(src/images/.icon-phone.png);
+}
+
+.icon--menu {
+  background-image: url(src/images/.icon-burger-menu.png);
+}
+/* #endregion */
+/* #region footer */
+.footer {
+
+
+}
+/* #endregion */
