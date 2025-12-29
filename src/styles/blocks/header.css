@@ -18,12 +18,12 @@
 
 .header__title {
   display: flex;
-  color: #FFFFFF;
+  color: #FFF;
   font-weight: 700;
   font-style: Bold;
   font-size: 48px;
   line-height: 100%;
-  letter-spacing: 0px;
+  letter-spacing: 0;
 }
 
 .header__bottom {
